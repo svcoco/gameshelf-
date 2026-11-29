@@ -1,0 +1,16 @@
+{
+  "appId": "com.gameshelf.app",
+  "appName": "Game-shelf",
+  "webDir": "dist",
+  "backgroundColor": "#14110e",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover",
+      "style": "DARK"
+    }
+  }
+}

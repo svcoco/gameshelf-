@@ -1,0 +1,32 @@
+{
+  "name": "game-shelf",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Game-shelf: control de colección de videojuegos (físicos y digitales), offline, con SQLite y respaldo en Google Drive",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "sync": "vite build && cap sync android",
+    "apk:debug": "npm run sync && cd android && ./gradlew assembleDebug",
+    "apk:release": "npm run sync && cd android && ./gradlew assembleRelease",
+    "icons": "node scripts/make-icons.mjs"
+  },
+  "dependencies": {
+    "@capacitor-community/sqlite": "^8.1.1",
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/browser": "^8.0.5",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/share": "^8.0.3",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.3",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.0"
+  }
+}
